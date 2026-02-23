@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Digital Agency Website – Next.js Project
 
-## Getting Started
+## About This Project
 
-First, run the development server:
+This project is a modern Digital Agency website built using Next.js and Tailwind CSS. The main purpose of this project was to practice real-world website structure, component-based development, and responsive UI design while learning modern frontend workflows.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The website includes a clean landing page layout with sections like Navbar, Hero, Services, About, Team, Contact, and Footer. It focuses on simple design, smooth navigation, and a professional layout that represents how an agency website can present services and team information online.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+* Modern responsive UI built with Tailwind CSS
+* Component-based structure using Next.js
+* Smooth single-page navigation with section links
+* Clean dark gradient design style
+* Contact section UI for user interaction
+* Deployed live using Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
 
-## Learn More
+* Next.js
+* React
+* Tailwind CSS
+* JavaScript (JSX)
 
-To learn more about Next.js, take a look at the following resources:
+## Learning Purpose
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project was created as part of my learning journey in Next.js. Since Next.js is new for me, I focused on understanding layout structure, reusable components, and real-world website sections. The goal was to build a complete agency-style website instead of just a basic portfolio page.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Live Demo
 
-## Deploy on Vercel
+https://digital-agency-nextjs-nine.vercel.app/
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Author
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Pratik Mishra
